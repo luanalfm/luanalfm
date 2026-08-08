@@ -2,29 +2,16 @@
 
 Analista de Sistemas e estudante de Sistemas de Informação na UFRPE, com foco em desenvolvimento backend, engenharia de software e sistemas financeiros.
 
-Atualmente venho aprofundando meus conhecimentos em Java, orientação a objetos, estruturas de dados, APIs, SQL e arquitetura de software.
+Atualmente aprofundando conhecimentos em **Java, APIs REST, SQL, orientação a objetos, estruturas de dados, arquitetura de software e cloud**.
 
 ## Tecnologias
 
-- Java
-- SQL
-- Python
-- C / C++
-- Git
-- APIs REST
-
-## Em evolução
-
-- Spring Boot
-- Engenharia de Software
-- Arquitetura de Software
-- Cloud
-- Sistemas distribuídos
+Java • SQL • Python • C/C++ • Git • APIs REST
 
 ## Projetos em destaque
 
-- **Programação II** — projetos acadêmicos em Java, incluindo um sistema acadêmico de análise de risco e alerta de fraude.
-- **Estrutura de Dados** — implementação de lista encadeada, busca, remoção, ordenação e gerenciamento de memória.
-- **Programação Estruturada em C** — exercícios envolvendo estruturas de controle, ponteiros, memória e arquivos.
+- **Programação II** — projetos acadêmicos em Java, incluindo um sistema de análise de risco e alerta de fraude.
+- **Estrutura de Dados** — lista encadeada, busca, remoção, ordenação e gerenciamento de memória.
+- **Programação Estruturada em C** — estruturas de controle, ponteiros, memória e arquivos.
 
-Este GitHub também registra minha evolução acadêmica ao longo da graduação.
+Este GitHub registra minha evolução acadêmica e o desenvolvimento de projetos voltados à Engenharia de Software.
